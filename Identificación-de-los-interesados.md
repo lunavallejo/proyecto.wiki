@@ -1,5 +1,0 @@
-![WhatsApp Image 2022-08-30 at 10 35 12 PM](https://user-images.githubusercontent.com/112451560/187587432-2195c2d8-8d5f-4700-988a-79cf06d36ec6.jpeg)
-![WhatsApp Image 2022-08-30 at 10 35 12 PM](https://user-images.githubusercontent.com/112451560/187587500-bc32620a-a0fa-4a49-a097-59e43d207d0e.jpeg)
-![WhatsApp Image 2022-08-30 at 10 35 12 PM](https://user-images.githubusercontent.com/112451560/187587570-55e70c52-e7c3-411e-bf56-5f53b8a17720.jpeg)
-![WhatsApp Image 2022-08-30 at 10 35 13 PM](https://user-images.githubusercontent.com/112451560/187587650-28deac32-4f81-4633-bce2-98144576d811.jpeg)
-![WhatsApp Image 2022-08-30 at 10 35 13 PM](https://user-images.githubusercontent.com/112451560/187587720-ca758bb1-b714-4dee-b6e2-16e0eaf9fde6.jpeg)
